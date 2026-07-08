@@ -1,0 +1,10 @@
+# Local env
+.env
+
+# Python
+__pycache__
+*.pyc
+
+# Editor
+.vscode
+.idea/
